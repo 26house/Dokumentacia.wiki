@@ -1,4 +1,11 @@
-<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Meeting_Room.png" alt="portfolio_view">
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Meeting Room.png" alt="portfolio_view">
+
+***
+
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/MeetingRoom_Right.png" alt="portfolio_view">
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/MeetingRoom_Left.png" alt="portfolio_view">
+
+***
 
 1. [General](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#general)
 2. [Booking](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#booking)
@@ -6,6 +13,8 @@
 4. [Scene](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#scene)
 5. [Light](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#light)
 6. [Shading](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#shading)
+
+***
 
 # __General__
 ### Menu buttons
@@ -23,6 +32,8 @@ Popis
 
 Popis
 
+***
+
 # __Booking__
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Booking.png" height="300" alt="portfolio_view">
 
@@ -37,6 +48,8 @@ Popis
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Booking_ExtendDialog.png" height="250" alt="portfolio_view">
 
 Popis
+
+***
 
 # __Overview__
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Overview.png" height="300" alt="portfolio_view">
@@ -81,6 +94,8 @@ Popis
 
 Popis
 
+***
+
 # __Scene__
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Scene.png" height="300" alt="portfolio_view">
 
@@ -116,6 +131,8 @@ Popis
 
 Popis
 
+***
+
 # __Light__
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Light.png" height="300" alt="portfolio_view">
 
@@ -135,6 +152,8 @@ Popis
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Light_Ambient.png" height="250" alt="portfolio_view">
 
 Popis
+
+***
 
 # __Shading__
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Shading.png" height="300" alt="portfolio_view">
