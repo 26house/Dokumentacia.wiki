@@ -1,5 +1,3 @@
-- [ ] Checkbox
-
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Meeting Room.png" alt="portfolio_view">
 
 ***
@@ -9,12 +7,20 @@
 
 ***
 
-1. [General](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#general)
-2. [Booking](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#booking)
-3. [Overview](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#overview)
-4. [Scene](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#scene)
-5. [Light](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#light)
-6. [Shading](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#shading)
+Component|Completion
+---------|----------
+[General](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#general)|
+---Menu Buttons |
+---Alerts |
+---General dialog windows |
+[Booking](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#booking)|
+---Events |
+---'Extend booking' dialog window |
+[Overview](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#overview)|
+[Scene](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#scene)|
+[Light](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#light)|
+[Shading](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#shading)|
+[Temperature](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#temperature)|
 
 ***
 
@@ -41,7 +47,7 @@ Popis
 
 Popis
 
-### Event
+### Events
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Booking_Now.png" height="125" alt="portfolio_view"> <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Booking_Next.png" height="125" alt="portfolio_view"> <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Booking_StateExtend.png" height="125" alt="portfolio_view"> <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Booking_StateEnding.png" height="125" alt="portfolio_view"> <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Booking_StateFree.png" height="125" alt="portfolio_view">
 
 Popis
