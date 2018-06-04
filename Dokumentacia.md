@@ -1,9 +1,11 @@
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Meeting_Room.png" alt="portfolio_view">
 
 1. [General](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#general)
-2. [Booking](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#Booking)
-3. [Overview](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#Overview)
-4.
+2. [Booking](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#booking)
+3. [Overview](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#overview)
+4. [Scene](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#scene)
+5. [Light](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#light)
+6. [Shading](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#shading)
 
 # __General__
 ### Menu buttons
@@ -131,5 +133,10 @@ Popis
 
 ### 'Ambient' slider
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Light_Ambient.png" height="250" alt="portfolio_view">
+
+Popis
+
+# __Shading__
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Shading.png" height="300" alt="portfolio_view">
 
 Popis
