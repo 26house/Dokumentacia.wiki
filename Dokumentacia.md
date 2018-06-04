@@ -1,3 +1,5 @@
+- [ ] Checkbox
+
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Meeting Room.png" alt="portfolio_view">
 
 ***
