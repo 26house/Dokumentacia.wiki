@@ -37,6 +37,11 @@ Component|Completion
 ---'Top lights color' slider|
 ---'Ambient' slider|
 [Shading](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#shading)|
+---'Shading' sliders|
+---'Auto' button|
+---'Auto Fins' button|
+---'Open Fins' button|
+---'Close Fins' button|
 [Temperature](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#temperature)|
 
 ***
@@ -207,5 +212,43 @@ Popis
 
 ### 'Close Fins' button
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Shading_FinsClose.png" height="125" alt="portfolio_view">
+
+Popis
+
+***
+
+# Temperature
+
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Temperature.png" height="300" alt="portfolio_view">
+
+Popis
+
+### 'Temperature' main display
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Temperature_MainDisplay.png" height="250" alt="portfolio_view">
+
+Popis
+
+### 'Outdoor temperature' display
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Temperature_OutdoorWeather.png" height="125" alt="portfolio_view">
+
+Popis
+
+### 'Wind Speed' display
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Temperature_WindSpeed.png" height="125" alt="portfolio_view">
+
+Popis
+
+### 'Humidity' display
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Temperature_Humidity.png" height="125" alt="portfolio_view">
+
+Popis
+
+### 'Air Quality' display
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Temperature_AirQuality.png" height="125" alt="portfolio_view">
+
+Popis
+
+### 'Forecast' display
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Temperature_Forecast.png" height="250" alt="portfolio_view">
 
 Popis
