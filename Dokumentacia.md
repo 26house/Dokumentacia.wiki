@@ -17,8 +17,25 @@ Component|Completion
 ---Events |
 ---'Extend booking' dialog window |
 [Overview](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#overview)|
+---'Temperature' display |
+---'Shading/Fins' display |
+---'Light' display |
+---'Scene' display |
+---'CO2 levels' display |
+---'Air supply' display |
+---'Humidity' display |
+---'Noise' display |
 [Scene](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#scene)|
+---Scene description |
+---'Default' button |
+---'Video conference' button |
+---'Discussion' button |
+---'Cinema' button |
+---'Create' button |
 [Light](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#light)|
+---'Top lights' slider |
+---'Top lights color' slider|
+---'Ambient' slider|
 [Shading](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#shading)|
 [Temperature](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#temperature)|
 
@@ -165,5 +182,30 @@ Popis
 
 # __Shading__
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Shading.png" height="300" alt="portfolio_view">
+
+Popis
+
+### 'Shading' sliders
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Shading_Sliders.png" height="250" alt="portfolio_view">
+
+Popis
+
+### 'Auto' button
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Shading_ShadingAuto.png" height="50" alt="portfolio_view">
+
+Popis
+
+### 'Auto Fins' button
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Shading_FinsAuto.png" height="125" alt="portfolio_view">
+
+Popis
+
+### 'Open Fins' button
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Shading_FinsOpen.png" height="125" alt="portfolio_view">
+
+Popis
+
+### 'Close Fins' button
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Shading_FinsClose.png" height="125" alt="portfolio_view">
 
 Popis
