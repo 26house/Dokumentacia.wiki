@@ -6,7 +6,7 @@
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/MeetingRoom_Left.png" alt="portfolio_view">
 
 ***
-[*back*](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#content)
+
 # Content
 Component|Completion
 ---------|----------
@@ -55,6 +55,7 @@ Component|Completion
 ***
 
 # __General__
+[*back*](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#content)
 ### Menu buttons
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/MenuButtons.png" height="250" alt="portfolio_view">
 
@@ -73,6 +74,7 @@ Popis
 ***
 
 # __Booking__
+[*back*](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#content)
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Booking.png" height="300" alt="portfolio_view">
 
 Popis
@@ -90,6 +92,7 @@ Popis
 ***
 
 # __Overview__
+[*back*](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#content)
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Overview.png" height="300" alt="portfolio_view">
 
 ### 'Temperature' display
@@ -135,6 +138,7 @@ Popis
 ***
 
 # __Scene__
+[*back*](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#content)
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Scene.png" height="300" alt="portfolio_view">
 
 Popis
@@ -172,6 +176,7 @@ Popis
 ***
 
 # __Light__
+[*back*](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#content)
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Light.png" height="300" alt="portfolio_view">
 
 Popis
@@ -194,6 +199,7 @@ Popis
 ***
 
 # __Shading__
+[*back*](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#content)
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Shading.png" height="300" alt="portfolio_view">
 
 Popis
@@ -228,11 +234,10 @@ Popis
 
 Popis
 
-
 ***
 
 # Temperature
-
+[*back*](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#content)
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Temperature.png" height="300" alt="portfolio_view">
 
 Popis
