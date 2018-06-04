@@ -43,6 +43,12 @@ Component|Completion
 ---'Open Fins' button|
 ---'Close Fins' button|
 [Temperature](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#temperature)|
+---'Temperature' main display |
+---'Outdoor temperature' display |
+---'Wind speed' display|
+---'Humidity' display|
+---'Air Quality' display|
+---'Forecast' display|
 
 ***
 
@@ -224,7 +230,7 @@ Popis
 Popis
 
 ### 'Temperature' main display
-<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Temperature_MainDisplay.png" height="250" alt="portfolio_view">
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Temperature_MainDisplay2.png" height="250" alt="portfolio_view">
 
 Popis
 
