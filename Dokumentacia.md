@@ -1,5 +1,10 @@
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Meeting_Room.png" alt="portfolio_view">
 
+1. [General](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#general)
+2. [Booking](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#Booking)
+3. [Overview](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#Overview)
+4.
+
 # __General__
 ### Menu buttons
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/MenuButtons.png" height="250" alt="portfolio_view">
