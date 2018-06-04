@@ -56,218 +56,225 @@ Component|Completion
 
 # __General__
 [*back*](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#content)
+
 ### Menu buttons
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/MenuButtons.png" height="250" alt="portfolio_view">
 
-Popis
+Description
 
 ### Alerts
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/General_Alert.png" height="250" alt="portfolio_view">
 
-Popis
+Description
 
 ### General dialog window
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Dialog.png" height="250" alt="portfolio_view">
 
-Popis
+Description
 
 ***
 
 # __Booking__
 [*back*](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#content)
+
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Booking.png" height="300" alt="portfolio_view">
 
-Popis
+Description
 
 ### Events
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Booking_Now.png" height="125" alt="portfolio_view"> <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Booking_Next.png" height="125" alt="portfolio_view"> <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Booking_StateExtend.png" height="125" alt="portfolio_view"> <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Booking_StateEnding.png" height="125" alt="portfolio_view"> <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Booking_StateFree.png" height="125" alt="portfolio_view">
 
-Popis
+Description
 
 ### 'Extend booking' dialog window
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Booking_ExtendDialog.png" height="250" alt="portfolio_view">
 
-Popis
+Description
 
 ***
 
 # __Overview__
 [*back*](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#content)
+
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Overview.png" height="300" alt="portfolio_view">
 
 ### 'Temperature' display
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Overview_Temperature.png" height="125" alt="portfolio_view">
 
-Popis
+Description
 
 ### 'Shading/Fins' display
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Overview_ShadingFins.png" height="125" alt="portfolio_view">
 
-Popis
+Description
 
 ### 'Light' display
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Overview_Light.png" height="125" alt="portfolio_view">
 
-Popis
+Description
 
 ### 'Scene' display
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Overview_Scene.png" height="125" alt="portfolio_view">
 
-Popis
+Description
 
 ### 'CO2 levels' display
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Overview_CO2levels.png" height="125" alt="portfolio_view">
 
-Popis
+Description
 
 ### 'Air supply' display
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Overview_AirSupply.png" height="125" alt="portfolio_view">
 
-Popis
+Description
 
 ### 'Humidity' display
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Overview_Humidity.png" height="125" alt="portfolio_view">
 
-Popis
+Description
 
 ### 'Noise' display
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Overview_Noise.png" height="125" alt="portfolio_view">
 
-Popis
+Description
 
 ***
 
 # __Scene__
 [*back*](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#content)
+
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Scene.png" height="300" alt="portfolio_view">
 
-Popis
+Description
 
 ### Scene description
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Scene_Description.png" height="125" alt="portfolio_view">
 
-Popis
+Description
 
 ### 'Default' button
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Scene_Default.png" height="125" alt="portfolio_view">
 
-Popis
+Description
 
 ### 'Video conference' button
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Scene_VideoConference.png" height="125" alt="portfolio_view">
 
-Popis
+Description
 
 ### 'Discussion' button
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Scene_Discussion.png" height="125" alt="portfolio_view">
 
-Popis
+Description
 
 ### 'Cinema' button
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Scene_Cinema.png" height="125" alt="portfolio_view">
 
-Popis
+Description
 
 ### 'Create' button
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Scene_Create.png" height="125" alt="portfolio_view">
 
-Popis
+Description
 
 ***
 
 # __Light__
 [*back*](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#content)
+
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Light.png" height="300" alt="portfolio_view">
 
-Popis
+Description
 
 ### 'Top lights' slider
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Light_TopLights.png" height="250" alt="portfolio_view">
 
-Popis
+Description
 
 ### 'Top lights color' slider
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Light_TopLightsWarmth.png" height="250" alt="portfolio_view">
 
-Popis
+Description
 
 ### 'Ambient' slider
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Light_Ambient.png" height="250" alt="portfolio_view">
 
-Popis
+Description
 
 ***
 
 # __Shading__
 [*back*](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#content)
+
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Shading.png" height="300" alt="portfolio_view">
 
-Popis
+Description
 
 ### 'Shading' sliders
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Shading_Sliders.png" height="250" alt="portfolio_view">
 
-Popis
+Description
 
 ### 'Auto' button
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Shading_ShadingAuto.png" height="50" alt="portfolio_view">
 
-Popis
+Description
 
 ### 'Auto Fins' button
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Shading_FinsAuto.png" height="125" alt="portfolio_view">
 
-Popis
+Description
 
 ### 'Open Fins' button
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Shading_FinsOpen.png" height="125" alt="portfolio_view">
 
-Popis
+Description
 
 ### 'Close Fins' button
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Shading_FinsClose.png" height="125" alt="portfolio_view">
 
-Popis
+Description
 
 ### Shading Disabled
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Shading_Disabled.png" height="250" alt="portfolio_view">
 
-Popis
+Description
 
 ***
 
 # Temperature
 [*back*](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#content)
+
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Temperature.png" height="300" alt="portfolio_view">
 
-Popis
+Description
 
 ### 'Temperature' main display
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Temperature_MainDisplay2.png" height="250" alt="portfolio_view">
 
-Popis
+Description
 
 ### 'Outdoor temperature' display
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Temperature_OutdoorWeather.png" height="125" alt="portfolio_view">
 
-Popis
+Description
 
 ### 'Wind Speed' display
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Temperature_WindSpeed.png" height="125" alt="portfolio_view">
 
-Popis
+Description
 
 ### 'Humidity' display
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Temperature_Humidity.png" height="125" alt="portfolio_view">
 
-Popis
+Description
 
 ### 'Air Quality' display
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Temperature_AirQuality.png" height="125" alt="portfolio_view">
 
-Popis
+Description
 
 ### 'Forecast' display
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Temperature_Forecast.png" height="250" alt="portfolio_view">
 
-Popis
+Description
