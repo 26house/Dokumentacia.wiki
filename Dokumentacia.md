@@ -6,7 +6,8 @@
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/MeetingRoom_Left.png" alt="portfolio_view">
 
 ***
-
+[*back*](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#content)
+# Content
 Component|Completion
 ---------|----------
 [General](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#general)|
@@ -42,6 +43,7 @@ Component|Completion
 ---'Auto Fins' button|
 ---'Open Fins' button|
 ---'Close Fins' button|
+---Shading Disabled|
 [Temperature](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#temperature)|
 ---'Temperature' main display |
 ---'Outdoor temperature' display |
@@ -220,6 +222,12 @@ Popis
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Shading_FinsClose.png" height="125" alt="portfolio_view">
 
 Popis
+
+### Shading Disabled
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Shading_Disabled.png" height="250" alt="portfolio_view">
+
+Popis
+
 
 ***
 
