@@ -96,7 +96,7 @@ Description
 # __Overview__
 [*back*](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#content)
 
-<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Overview.png" height="300" alt="portfolio_view">
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Overview.png" height="300" alt="portfolio_view"> <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Overview2.png" height="300" alt="portfolio_view">
 
 ### 'Temperature' display
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Overview_Temperature.png" height="125" alt="portfolio_view">
