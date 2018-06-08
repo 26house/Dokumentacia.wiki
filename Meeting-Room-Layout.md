@@ -4,24 +4,39 @@
 # Content
 Component|Completion
 ---------|----------
-[General](https://github.com/26house/Dokumentacia/wiki/All-Components#general)|
----Menu Buttons |
----Alerts |
----General dialog windows |
-[Booking](https://github.com/26house/Dokumentacia/wiki/All-Components#booking)|
----Events |
----'Extend booking' dialog window |
+[General](https://github.com/26house/Dokumentacia/wiki/Meeting-Room-Layout#general)|
+[Booking](https://github.com/26house/Dokumentacia/wiki/Meeting-Room-Layout#booking)|
 [Overview](https://github.com/26house/Dokumentacia/wiki/Meeting-Room-Layout#overview)|
 [Scene](https://github.com/26house/Dokumentacia/wiki/Meeting-Room-Layout#scene)|
 [Light](https://github.com/26house/Dokumentacia/wiki/Meeting-Room-Layout#light)|
 [Shading](https://github.com/26house/Dokumentacia/wiki/Meeting-Room-Layout#shading)|
 [Temperature](https://github.com/26house/Dokumentacia/wiki/Meeting-Room-Layout#temperature)|
 
+# General
+
+Description
+### [Components](https://github.com/26house/Dokumentacia/wiki/All-Components#general)
+- Menu Buttons
+- Alerts
+- General dialog windows
+
+***
+
+# Booking
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Booking.png" height="300" alt="portfolio_view">
+
+Description
+### [Components](https://github.com/26house/Dokumentacia/wiki/All-Components#booking)
+- Events 
+- 'Extend booking' dialog window 
+
+***
+
 # Overview
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Overview.png" height="300" alt="portfolio_view">
 
 Description
-### [Components](https://github.com/26house/Dokumentacia/wiki/All-Components#Overview)
+### [Components](https://github.com/26house/Dokumentacia/wiki/All-Components#overview)
 - 'Temperature' display 
 - 'Shading/Fins' display 
 - 'Light' display 
@@ -37,7 +52,7 @@ Description
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Scene.png" height="300" alt="portfolio_view">
 
 Description
-### [Components](https://github.com/26house/Dokumentacia/wiki/All-Components#Scene)
+### [Components](https://github.com/26house/Dokumentacia/wiki/All-Components#scene)
 - Scene description 
 - 'Default' button 
 - 'Video conference' button 
@@ -51,7 +66,7 @@ Description
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Light.png" height="300" alt="portfolio_view">
 
 Description
-### [Components](https://github.com/26house/Dokumentacia/wiki/All-Components#Light)
+### [Components](https://github.com/26house/Dokumentacia/wiki/All-Components#light)
 - 'Top lights' slider 
 - 'Top lights color' slider
 - 'Ambient' slider
