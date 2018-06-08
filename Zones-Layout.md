@@ -1,7 +1,3 @@
-<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Zones_Original.png" height="300" alt="portfolio_view">
-
-***
-
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Zones_Left.png" alt="portfolio_view">
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Zones_Right.png" alt="portfolio_view">
 
@@ -10,7 +6,7 @@
 # Content
 Component|Completion
 ---------|----------
-[Multiple-zones Homescreen](https://github.com/26house/Dokumentacia/wiki/Zones-Layout#general)|
+[Multiple-zones Homescreen](https://github.com/26house/Dokumentacia/wiki/Zones-Layout#multiple-zones-homescreen)|
 [General](https://github.com/26house/Dokumentacia/wiki/Zones-Layout#general)|
 [Overview](https://github.com/26house/Dokumentacia/wiki/Zones-Layout#overview)|
 [Light](https://github.com/26house/Dokumentacia/wiki/Zones-Layout#light)|
@@ -19,12 +15,23 @@ Component|Completion
 
 ***
 # Multiple-zones Homescreen
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Zones_Original.png" height="300" alt="portfolio_view">
+
+Description
+### [Overview Components](https://github.com/26house/Dokumentacia/wiki/All-Components#overview)
+- 'Temperature' display 
+- 'Shading/Fins' display 
+- 'Light (on/off)' display 
+
+### [Other Components](https://github.com/26house/Dokumentacia/wiki/All-Components#general)
+- 'Change' zones button
+
 
 # General
 
 Description
 ### [Components](https://github.com/26house/Dokumentacia/wiki/All-Components#general)
-- Menu Buttons
+- 'Back to zones' button
 - Alerts
 - General dialog windows
 
@@ -37,7 +44,7 @@ Description
 ### [Components](https://github.com/26house/Dokumentacia/wiki/All-Components#overview)
 - 'Temperature' display 
 - 'Shading/Fins' display 
-- 'Light' display 
+- 'Light (lux)' display 
 - 'CO2 levels' display 
 - 'Air supply' display 
 - 'Humidity' display 
