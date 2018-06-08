@@ -3,14 +3,14 @@
 # Content
 Component|Completion
 ---------|----------
-[General](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#general)|
+[General](https://github.com/26house/Dokumentacia/wiki/All-Elements#general)|
 ---Menu Buttons |
 ---Alerts |
 ---General dialog windows |
-[Booking](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#booking)|
+[Booking](https://github.com/26house/Dokumentacia/wiki/All-Elements#booking)|
 ---Events |
 ---'Extend booking' dialog window |
-[Overview](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#overview)|
+[Overview](https://github.com/26house/Dokumentacia/wiki/All-Elements#overview)|
 ---'Temperature' display |
 ---'Shading/Fins' display |
 ---'Light' display |
@@ -19,25 +19,25 @@ Component|Completion
 ---'Air supply' display |
 ---'Humidity' display |
 ---'Noise' display |
-[Scene](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#scene)|
+[Scene](https://github.com/26house/Dokumentacia/wiki/All-Elements#scene)|
 ---Scene description |
 ---'Default' button |
 ---'Video conference' button |
 ---'Discussion' button |
 ---'Cinema' button |
 ---'Create' button |
-[Light](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#light)|
+[Light](https://github.com/26house/Dokumentacia/wiki/All-Elements#light)|
 ---'Top lights' slider |
 ---'Top lights color' slider|
 ---'Ambient' slider|
-[Shading](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#shading)|
+[Shading](https://github.com/26house/Dokumentacia/wiki/All-Elements#shading)|
 ---'Shading' sliders|
 ---'Auto' button|
 ---'Auto Fins' button|
 ---'Open Fins' button|
 ---'Close Fins' button|
 ---Shading Disabled|
-[Temperature](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#temperature)|
+[Temperature](https://github.com/26house/Dokumentacia/wiki/All-Elements#temperature)|
 ---'Temperature' main display |
 ---'Outdoor temperature' display |
 ---'Wind speed' display|
@@ -48,7 +48,7 @@ Component|Completion
 ***
 
 # __General__
-[*back*](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#content)
+[*back*](https://github.com/26house/Dokumentacia/wiki/All-Elements#content)
 
 ### Menu buttons
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/MenuButtons.png" height="250" alt="portfolio_view">
@@ -68,7 +68,7 @@ Description
 ***
 
 # __Booking__
-[*back*](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#content)
+[*back*](https://github.com/26house/Dokumentacia/wiki/All-Elements#content)
 
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Booking.png" height="300" alt="portfolio_view">
 
@@ -87,7 +87,7 @@ Description
 ***
 
 # __Overview__
-[*back*](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#content)
+[*back*](https://github.com/26house/Dokumentacia/wiki/All-Elements#content)
 
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Overview.png" height="300" alt="portfolio_view"> <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Overview2.png" height="300" alt="portfolio_view">
 
@@ -134,7 +134,7 @@ Description
 ***
 
 # __Scene__
-[*back*](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#content)
+[*back*](https://github.com/26house/Dokumentacia/wiki/All-Elements#content)
 
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Scene.png" height="300" alt="portfolio_view">
 
@@ -173,7 +173,7 @@ Description
 ***
 
 # __Light__
-[*back*](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#content)
+[*back*](https://github.com/26house/Dokumentacia/wiki/All-Elements#content)
 
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Light.png" height="300" alt="portfolio_view">
 
@@ -197,7 +197,7 @@ Description
 ***
 
 # __Shading__
-[*back*](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#content)
+[*back*](https://github.com/26house/Dokumentacia/wiki/All-Elements#content)
 
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Shading.png" height="300" alt="portfolio_view">
 
@@ -236,7 +236,7 @@ Description
 ***
 
 # Temperature
-[*back*](https://github.com/26house/Dokumentacia/wiki/Dokumentacia#content)
+[*back*](https://github.com/26house/Dokumentacia/wiki/All-Elements#content)
 
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Temperature.png" height="300" alt="portfolio_view">
 
