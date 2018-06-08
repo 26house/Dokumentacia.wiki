@@ -1,6 +1,8 @@
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/MeetingRoom_Right.png" alt="portfolio_view">
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/MeetingRoom_Left.png" alt="portfolio_view">
 
+***
+
 # Content
 Component|Completion
 ---------|----------
@@ -11,6 +13,8 @@ Component|Completion
 [Light](https://github.com/26house/Dokumentacia/wiki/Meeting-Room-Layout#light)|
 [Shading](https://github.com/26house/Dokumentacia/wiki/Meeting-Room-Layout#shading)|
 [Temperature](https://github.com/26house/Dokumentacia/wiki/Meeting-Room-Layout#temperature)|
+
+***
 
 # General
 
@@ -39,7 +43,7 @@ Description
 ### [Components](https://github.com/26house/Dokumentacia/wiki/All-Components#overview)
 - 'Temperature' display 
 - 'Shading/Fins' display 
-- 'Light' display 
+- 'Light (lux)' display 
 - 'Scene' display 
 - 'CO2 levels' display 
 - 'Air supply' display 
