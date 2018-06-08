@@ -5,6 +5,8 @@ Component|Completion
 ---------|----------
 [General](https://github.com/26house/Dokumentacia/wiki/All-Components#general)|
 ---Menu Buttons |
+---'Back to zones' button|
+---'Change' zones button|
 ---Alerts |
 ---General dialog windows |
 [Booking](https://github.com/26house/Dokumentacia/wiki/All-Components#booking)|
@@ -13,7 +15,8 @@ Component|Completion
 [Overview](https://github.com/26house/Dokumentacia/wiki/All-Components#overview)|
 ---'Temperature' display |
 ---'Shading/Fins' display |
----'Light' display |
+---'Light (lux)' display |
+---'Light (on/off)' display |
 ---'Scene' display |
 ---'CO2 levels' display |
 ---'Air supply' display |
@@ -27,9 +30,8 @@ Component|Completion
 ---'Cinema' button |
 ---'Create' button |
 [Light](https://github.com/26house/Dokumentacia/wiki/All-Components#light)|
----'Top lights' slider |
----'Top lights color' slider|
----'Ambient' slider|
+---'Light' slider |
+---'Color' slider|
 [Shading](https://github.com/26house/Dokumentacia/wiki/All-Components#shading)|
 ---'Shading' sliders|
 ---'Auto' button|
@@ -48,10 +50,18 @@ Component|Completion
 ***
 
 # __General__
-[*back*](https://github.com/26house/Dokumentacia/wiki/All-Components#content)
-
 ### Menu buttons
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/MenuButtons.png" height="250" alt="portfolio_view">
+
+Description
+
+### 'Back to zones' buttons
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Zones_Back.png" height="250" alt="portfolio_view">
+
+Description
+
+### 'Change' zones buttons
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/General_Change.png" height="75" alt="portfolio_view">
 
 Description
 
@@ -68,8 +78,6 @@ Description
 ***
 
 # Booking
-[*back*](https://github.com/26house/Dokumentacia/wiki/All-Components#content)
-
 ### Events
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Booking_Now.png" height="125" alt="portfolio_view"> <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Booking_Next.png" height="125" alt="portfolio_view"> <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Booking_StateExtend.png" height="125" alt="portfolio_view"> <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Booking_StateEnding.png" height="125" alt="portfolio_view"> <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Booking_StateFree.png" height="125" alt="portfolio_view">
 
@@ -83,8 +91,6 @@ Description
 ***
 
 # Overview
-[*back*](https://github.com/26house/Dokumentacia/wiki/All-Components#content)
-
 ### 'Temperature' display
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Overview_Temperature.png" height="125" alt="portfolio_view">
 
@@ -101,7 +107,7 @@ Description
 Description
 
 ### 'Light (on/off)' display
-<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Overview_Light.png" height="125" alt="portfolio_view">
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Overview_Light2.png" height="125" alt="portfolio_view">
 
 Description
 
@@ -133,8 +139,6 @@ Description
 ***
 
 # Scene
-[*back*](https://github.com/26house/Dokumentacia/wiki/All-Components#content)
-
 ### Scene description
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Scene_Description.png" height="125" alt="portfolio_view">
 
@@ -168,28 +172,20 @@ Description
 ***
 
 # Light
-[*back*](https://github.com/26house/Dokumentacia/wiki/All-Components#content)
-
-### 'Top lights' slider
-<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Light_TopLights.png" height="250" alt="portfolio_view">
+### 'Light' slider
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Light_Light.png" height="250" alt="portfolio_view">
 
 Description
 
-### 'Top lights color' slider
+### 'Color' slider
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Light_TopLightsWarmth.png" height="250" alt="portfolio_view">
 
 Description
 
-### 'Ambient' slider
-<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Light_Ambient.png" height="250" alt="portfolio_view">
-
-Description
 
 ***
 
 # Shading
-[*back*](https://github.com/26house/Dokumentacia/wiki/All-Components#content)
-
 ### 'Shading' sliders
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Shading_Sliders.png" height="250" alt="portfolio_view">
 
@@ -223,8 +219,6 @@ Description
 ***
 
 # Temperature
-[*back*](https://github.com/26house/Dokumentacia/wiki/All-Components#content)
-
 ### 'Temperature' main display
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Temperature_MainDisplay2.png" height="250" alt="portfolio_view">
 
