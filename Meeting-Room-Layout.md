@@ -27,7 +27,7 @@ Description
 
 Description
 ### [Components](https://github.com/26house/Dokumentacia/wiki/All-Components#booking)
-- Events 
+- *Now* and *Next* Events 
 - 'Extend booking' dialog window 
 
 ***
@@ -67,9 +67,9 @@ Description
 
 Description
 ### [Components](https://github.com/26house/Dokumentacia/wiki/All-Components#light)
-- 'Top lights' slider 
-- 'Top lights color' slider
-- 'Ambient' slider
+- *Top lights* 'Light' slider 
+- *Top lights* 'Color' slider
+- *Ambient* 'Light' slider
 
 ***
 
