@@ -1,11 +1,4 @@
-<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Meeting Room.png" alt="portfolio_view">
 
-***
-
-<img src="https://github.com/26house/Dokumentacia/blob/master/Images/MeetingRoom_Right.png" alt="portfolio_view">
-<img src="https://github.com/26house/Dokumentacia/blob/master/Images/MeetingRoom_Left.png" alt="portfolio_view">
-
-***
 
 # Content
 Component|Completion
