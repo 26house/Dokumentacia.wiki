@@ -95,7 +95,12 @@ Description
 
 Description
 
-### 'Light' display
+### 'Light (lux)' display
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Overview_Light.png" height="125" alt="portfolio_view">
+
+Description
+
+### 'Light (on/off)' display
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Overview_Light.png" height="125" alt="portfolio_view">
 
 Description
