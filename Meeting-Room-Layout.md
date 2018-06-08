@@ -1,3 +1,9 @@
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/MeetingRoom_Right.png" alt="portfolio_view">
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/MeetingRoom_Left.png" alt="portfolio_view">
+
+# Content
+Component|Completion
+---------|----------
 [General](https://github.com/26house/Dokumentacia/wiki/All-Components#general)|
 ---Menu Buttons |
 ---Alerts |
@@ -5,34 +11,58 @@
 [Booking](https://github.com/26house/Dokumentacia/wiki/All-Components#booking)|
 ---Events |
 ---'Extend booking' dialog window |
-[Overview](https://github.com/26house/Dokumentacia/wiki/All-Components#overview)|
----'Temperature' display |
----'Shading/Fins' display |
----'Light' display |
----'Scene' display |
----'CO2 levels' display |
----'Air supply' display |
----'Humidity' display |
----'Noise' display |
-[Scene](https://github.com/26house/Dokumentacia/wiki/All-Components#scene)|
----Scene description |
----'Default' button |
----'Video conference' button |
----'Discussion' button |
----'Cinema' button |
----'Create' button |
-[Light](https://github.com/26house/Dokumentacia/wiki/All-Components#light)|
----'Top lights' slider |
----'Top lights color' slider|
----'Ambient' slider|
-[Shading](https://github.com/26house/Dokumentacia/wiki/All-Components#shading)|
+[Overview](https://github.com/26house/Dokumentacia/wiki/Meeting-Room-Layout#overview)|
+[Scene](https://github.com/26house/Dokumentacia/wiki/Meeting-Room-Layout#scene)|
+[Light](https://github.com/26house/Dokumentacia/wiki/Meeting-Room-Layout#light)|
+[Shading](https://github.com/26house/Dokumentacia/wiki/Meeting-Room-Layout#shading)|
 [Temperature](https://github.com/26house/Dokumentacia/wiki/Meeting-Room-Layout#temperature)|
+
+# Overview
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Overview.png" height="300" alt="portfolio_view">
+
+Description
+### [Components](https://github.com/26house/Dokumentacia/wiki/All-Components#Overview)
+- 'Temperature' display 
+- 'Shading/Fins' display 
+- 'Light' display 
+- 'Scene' display 
+- 'CO2 levels' display 
+- 'Air supply' display 
+- 'Humidity' display 
+- 'Noise' display 
+
+***
+
+# Scene
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Scene.png" height="300" alt="portfolio_view">
+
+Description
+### [Components](https://github.com/26house/Dokumentacia/wiki/All-Components#Scene)
+- Scene description 
+- 'Default' button 
+- 'Video conference' button 
+- 'Discussion' button 
+- 'Cinema' button 
+- 'Create' button 
+
+***
+
+# Light
+<img src="https://github.com/26house/Dokumentacia/blob/master/Images/Light.png" height="300" alt="portfolio_view">
+
+Description
+### [Components](https://github.com/26house/Dokumentacia/wiki/All-Components#Light)
+- 'Top lights' slider 
+- 'Top lights color' slider
+- 'Ambient' slider
+
+***
 
 # Shading
 <img src="https://github.com/26house/Dokumentacia/blob/master/Images/Shading.png" height="300" alt="portfolio_view">
 
 Description
-### [Components](https://github.com/26house/Dokumentacia/wiki/All-Components#temperature)
+### [Components](https://github.com/26house/Dokumentacia/wiki/All-Components#shading)
 
 - 'Shading' sliders
 - 'Auto' button
